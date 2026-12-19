@@ -1,5 +1,7 @@
 # Comment Reply Helper
 
+[![CI](https://github.com/arghhub666/comment-reply-helper/actions/workflows/ci.yml/badge.svg)](https://github.com/arghhub666/comment-reply-helper/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Agensi](https://img.shields.io/badge/Agensi-free_skill-7c3aed)](https://agensi.io/skills/comment-reply-helper)
+
 A free AI-agent skill for content creators. Paste your comments in,
 get short reply drafts back that sound like you read them. You paste
 and send each reply yourself.
@@ -44,3 +46,18 @@ light or firm and polite are available when you ask.
 ## Price
 
 Free on Agensi.
+
+## What's inside
+
+This repository contains the complete free skill package:
+
+- `SKILL.md`
+- `references/reply-patterns.md`
+- `LICENSE` - MIT License
+- `.github/workflows/ci.yml` - automated checks that run on every push
+
+The same skill is also listed for free on Agensi: https://agensi.io/skills/comment-reply-helper
+
+## License
+
+[MIT](LICENSE). Copyright (c) 2026 ARGH.
